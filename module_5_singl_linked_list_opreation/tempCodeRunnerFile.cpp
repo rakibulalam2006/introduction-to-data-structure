@@ -1,0 +1,2 @@
+d = NULL;
+    // Node*tail = 

@@ -3,14 +3,14 @@ using namespace std;
 class Node
 {
 public:
-    Node *prev;
     int val;
+    Node *prev;
     Node *next;
 
     Node(int val)
     {
-        this->prev = NULL;
         this->val = val;
+        this->prev = NULL;
         this->next = NULL;
     }
 };

@@ -46,7 +46,7 @@ int main()
     tail->prev = b;
     insert_at_head(head, 100);
     insert_at_head(head, 200);
-    cout << "from main function: " << head->val << endl;
+    insert_at_head(head, 300);
     print_forword(head);
     return 0;
 }

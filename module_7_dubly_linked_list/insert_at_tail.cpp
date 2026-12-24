@@ -39,22 +39,16 @@ int main()
 {
     Node *head = NULL;
     Node *tail = NULL;
-    // Node *head = new Node(10);
-    // Node *a = new Node(20);
-    // Node *b = new Node(30);
-    // Node *tail = new Node(40);
-
-    // head->next = a;
-    // a->prev = head;
-
-    // a->next = b;
-    // b->prev = a;
-
-    // b->next = tail;
-    // tail->prev = b;
-    insert_at_tail(head, tail, 50);
-    insert_at_tail(head, tail, 60);
-
+    int val;
+    while (true)
+    {
+        cin >> val;
+        if (val == -1)
+        {
+            break;
+        }
+        insert_at_tail(head, tail, val);
+    }
     print_forword(head);
     return 0;
 }
